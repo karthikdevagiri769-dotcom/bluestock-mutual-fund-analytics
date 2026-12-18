@@ -1,0 +1,8 @@
+requested_code,requested_label,api_scheme_name,api_fund_house,name_match,raw_csv
+125497,HDFC Top 100 Direct,SBI SMALL CAP FUND - Direct Plan - Growth,SBI Mutual Fund,False,data\raw\live_nav_125497.csv
+119551,SBI Bluechip,Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment,Aditya Birla Sun Life Mutual Fund,False,data\raw\live_nav_119551.csv
+120503,ICICI Bluechip,Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option,Axis Mutual Fund,False,data\raw\live_nav_120503.csv
+118632,Nippon Large Cap,Nippon India Large Cap Fund - Direct Plan - Growth Option,Nippon India Mutual Fund,True,data\raw\live_nav_118632.csv
+119092,Axis Bluechip,HDFC Money Market Fund - Direct Plan - Growth Option,HDFC Mutual Fund,False,data\raw\live_nav_119092.csv
+120841,Kotak Bluechip,Quant Mid Cap Fund - Direct Plan - Growth Option,quant Mutual Fund,False,data\raw\live_nav_120841.csv
+
